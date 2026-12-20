@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>高二物理培优练习：安培力与洛伦兹力（教师版·答案与命题说明）</title>
+<style>
+:root{
+  --ink:#17202a; --sub:#5b6570; --line:#c9ced4; --soft:#f4f5f7; --accent:#8c2b2b; --blue:#2f5d8a;
+}
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;}
+body{
+  background:#e7eaee; color:var(--ink);
+  font-family:"SimSun","Songti SC","Noto Serif SC",serif;
+  font-size:14.5px; line-height:1.82;
+}
+.page{
+  width:210mm; min-height:297mm; margin:16px auto; background:#fff;
+  padding:15mm 15mm 16mm;
+  box-shadow:0 2px 16px rgba(15,23,42,.12);
+}
+.kicker{font-family:"SimHei","Microsoft YaHei",sans-serif;font-size:12px;letter-spacing:.14em;color:var(--accent);text-align:center;}
+h1{font-family:"SimHei","Microsoft YaHei",sans-serif;font-size:22px;letter-spacing:.04em;text-align:center;margin:8px 0 8px;font-weight:700;}
+.meta{display:flex;justify-content:center;gap:22px;flex-wrap:wrap;font-size:12.5px;color:var(--sub);}
+.rule{border:none;border-top:1.6px solid var(--ink);margin:12px 0 5px;}
+.rule-thin{border:none;border-top:.8px solid var(--line);margin:5px 0 14px;}
+.notice{font-size:12.5px;color:#39424c;background:var(--soft);border-left:3px solid var(--accent);padding:7px 14px;line-height:1.75;margin-bottom:4px;}
+h2{font-family:"SimHei","Microsoft YaHei",sans-serif;font-size:16px;margin:22px 0 6px;letter-spacing:.03em;padding-left:9px;border-left:4px solid var(--accent);line-height:1.35;break-after:avoid;page-break-after:avoid;}
+h3{font-family:"SimHei","Microsoft YaHei",sans-serif;font-size:13.5px;margin:16px 0 4px;letter-spacing:.02em;break-after:avoid;page-break-after:avoid;}
+p{margin:4px 0;text-align:justify;}
+.quick{width:100%;border-collapse:collapse;margin:8px 0 10px;font-size:13.5px;}
+.quick th,.quick td{border:1px solid #8f99a4;padding:6px 8px;text-align:center;}
+.quick th{background:#f1f3f5;font-family:"SimHei","Microsoft YaHei",sans-serif;font-weight:400;}
+.quick td.ans{font-family:"Times New Roman","SimSun",serif;font-weight:700;color:var(--accent);letter-spacing:.04em;font-size:14.5px;}
+.ans-box{border:1px solid #c9ced4;border-radius:6px;padding:8px 14px;margin:6px 0 12px;background:#fbfbfc;font-size:13.5px;}
+.ans-box b{font-family:"SimHei","Microsoft YaHei",sans-serif;}
+.a-item{padding:11px 0 9px;border-top:1px dashed #dfe3e7;break-inside:avoid;page-break-inside:avoid;}
+.a-item:first-of-type{border-top:none;}
+.a-head{font-family:"SimHei","Microsoft YaHei",sans-serif;font-size:14.5px;margin:0 0 3px;display:flex;justify-content:space-between;align-items:baseline;gap:10px;}
+.a-head .ans{color:var(--accent);}
+.a-head .lv{font-family:"SimSun",serif;font-weight:400;font-size:12px;color:var(--sub);white-space:nowrap;}
+.tag{font-family:"SimHei","Microsoft YaHei",sans-serif;font-size:11.5px;color:#fff;background:var(--blue);padding:1px 6px;border-radius:3px;margin-right:6px;vertical-align:1px;font-weight:400;}
+.tag.warn{background:var(--accent);}
+.tag.plain{background:#4e5a66;}
+table.spec{width:100%;border-collapse:collapse;font-size:11.8px;line-height:1.62;margin:6px 0 8px;}
+table.spec th,table.spec td{border:1px solid #8f99a4;padding:4px 6px;vertical-align:top;text-align:left;}
+table.spec th{background:#f1f3f5;font-family:"SimHei","Microsoft YaHei",sans-serif;font-weight:400;text-align:center;white-space:nowrap;}
+table.spec td.c{text-align:center;white-space:nowrap;}
+table.spec tr,table.diff tr{break-inside:avoid;page-break-inside:avoid;}
+table.spec thead,table.diff thead{display:table-header-group;}
+table.diff{width:100%;border-collapse:collapse;font-size:12.8px;margin:6px 0 8px;break-inside:avoid;page-break-inside:avoid;}
+table.diff th,table.diff td{border:1px solid #8f99a4;padding:5px 8px;text-align:center;}
+table.diff th{background:#f1f3f5;font-family:"SimHei","Microsoft YaHei",sans-serif;font-weight:400;}
+ul.plain{margin:4px 0 6px;padding-left:1.4em;}
+ul.plain li{margin:3px 0;text-align:justify;}
+.formula{font-family:"Times New Roman","SimSun",serif;}
+.small{font-size:12px;color:var(--sub);}
+.foot{margin-top:22px;text-align:center;font-size:11.5px;color:#98a1aa;letter-spacing:.08em;}
+@media (max-width:820px){ .page{width:auto;margin:0;padding:18px 16px;box-shadow:none;} body{background:#fff;} table.spec{font-size:11px;} }
+@media print{
+  body{background:#fff;font-size:13.8px;}
+  .page{width:auto;min-height:auto;margin:0;padding:0;box-shadow:none;}
+  @page{size:A4;margin:13mm 13mm 12mm;}
+  h2{margin-top:16px;}
+}
+</style>
+</head>
+<body>
+<main class="page">
+
+  <div class="kicker">教师版 · 答案 · 解析 · 命题说明</div>
+  <h1>高二物理培优练习：安培力与洛伦兹力</h1>
+  <div class="meta">
+    <span>对应学生版第 1～8 题</span><span>满分 70 分</span><span>全卷加权预估难度 0.69</span>
+  </div>
+  <hr class="rule"><hr class="rule-thin">
+
+  <div class="notice">
+    <b>使用说明：</b>本文件含参考答案速查、逐题解析、评分参考与命题说明（双向细目表、考点覆盖分析、难度分布）。各题“预估难度”为命题预估的得分率，建议结合班级实测数据修正后再归档。
+  </div>
+
+  <h2>一、参考答案速查</h2>
+  <table class="quick">
+    <tr><th style="width:12%;">题号</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th></tr>
+    <tr><td style="font-family:'SimHei',sans-serif;">答案</td><td class="ans">BCD</td><td class="ans">BC</td><td class="ans">AC</td><td class="ans">ABC</td><td class="ans">AB</td><td class="ans">BC</td></tr>
+  </table>
+  <div class="ans-box">
+    <p><b>7．（16 分）</b>（1）竖直向下；大于　（2）2.00；<i>B</i>＝<i>k</i>/(<i>NL</i>)；0.40　（3）50（或 <i>N</i>）　（4）ABD</p>
+    <p><b>8．（18 分）</b>（1）<i>I</i>＝6 A；安培力大小 1.5 N、方向水平向右；支持力大小 2.5 N　（2）磁感应强度大小 0.4 T；压力大小 1.6 N、方向垂直斜面向下　（3）加速度大小 3 m/s²、方向沿斜面向下</p>
+  </div>
+
+  <h2>二、逐题解析</h2>
+
+  <div class="a-item">
+    <div class="a-head"><span>第 1 题　答案：<span class="ans">BCD</span></span><span class="lv">预估难度 0.82 · 容易</span></div>
+    <p><span class="tag">解析</span>A 错误：粒子带负电，用左手定则时四指应指向其运动的反方向（水平向左），让磁感线穿入掌心，拇指指向竖直向下，故 <i>P</i> 点所受洛伦兹力方向竖直向下。</p>
+    <p>B 正确：洛伦兹力方向始终与速度方向垂直，对粒子不做功，粒子只受洛伦兹力时动能保持不变。</p>
+    <p>C 正确：粒子沿垂直于纸面的方向射入，速度方向与磁感线平行，不受洛伦兹力。</p>
+    <p>D 正确：<i>F</i>＝<i>qvB</i>&thinsp;sin30°＝<i>qvB</i>/2。</p>
+    <p><span class="tag warn">易错</span>负电荷用左手定则漏掉“四指反向”（错选 A）；把 <i>F</i>＝<i>qvB</i> 当成任意方向都成立的公式（误判 C 或 D）；把“在磁场中运动”等同于“一定受洛伦兹力”。</p>
+  </div>
+
+  <div class="a-item">
+    <div class="a-head"><span>第 2 题　答案：<span class="ans">BC</span></span><span class="lv">预估难度 0.72 · 中档</span></div>
+    <p><span class="tag">解析</span>直导线右侧的磁场方向垂直纸面向里，且离导线越远磁场越弱。</p>
+    <p>线框左边 <i>da</i> 中电流向上，与 <i>I</i><sub>1</sub> 同向，受到指向 <i>MN</i> 的吸引力；右边 <i>bc</i> 中电流向下，与 <i>I</i><sub>1</sub> 反向，受到背离 <i>MN</i> 的排斥力。因 <i>da</i> 边所在处磁场更强，线框所受合力方向向左，有向 <i>MN</i> 靠近的趋势，B 正确、A 错误。</p>
+    <p>上边 <i>ab</i> 电流向右，安培力竖直向上；下边 <i>cd</i> 电流向左，安培力竖直向下；左边受力向左、右边受力向右（强弱不等）。左右两边受力相互背离，上下两边受力也相互背离，线框有扩张趋势，C 正确。</p>
+    <p>若仅将线框电流反向，<i>da</i> 边变为反向电流受排斥（向右，较强），<i>bc</i> 边变为同向电流受吸引（向左，较弱），合力方向向右，D 错误。</p>
+    <p><span class="tag warn">易错</span>把“闭合线框在匀强磁场中安培力合力为零”套用到非匀强磁场（错选 A）；判断了受力方向却忽略“近强远弱”，把合力方向判反。</p>
+  </div>
+
+  <div class="a-item">
+    <div class="a-head"><span>第 3 题　答案：<span class="ans">AC</span></span><span class="lv">预估难度 0.70 · 中档</span></div>
+    <p><span class="tag">解析</span><i>ab</i> 段电流水平向右，由左手定则得安培力竖直向上，<i>F</i><sub><i>ab</i></sub>＝<i>IBL</i>，A 正确。</p>
+    <p><i>bc</i> 段电流竖直向下，由左手定则得安培力水平向右，大小为 <i>IBL</i>，B 错误。</p>
+    <p>弯曲导线在匀强磁场中所受安培力等效于连接首尾两端点 <i>a</i>、<i>c</i> 的直导线所受安培力，等效长度 <i>L</i><sub><i>ac</i></sub>＝√2<i>L</i>，故整根导线所受安培力大小 <i>F</i>＝<i>IB</i>·√2<i>L</i>＝√2<i>IBL</i>，C 正确。</p>
+    <p>等效电流方向由 <i>a</i> 指向 <i>c</i>（斜向右下），由左手定则得合力方向垂直于 <i>ac</i> 连线斜向右上，与 <i>ac</i> 连线成 90°，D 错误。</p>
+    <p>补充：若把导线首尾相接弯成闭合线框放在匀强磁场中，等效长度为零，所受安培力合力为零。</p>
+    <p><span class="tag warn">易错</span>把两段安培力大小直接相加得到 2<i>IBL</i>；误认为合力方向沿等效直导线 <i>ac</i> 的方向；有效长度取成两段长度之和或圆弧长。</p>
+  </div>
+
+  <div class="a-item">
+    <div class="a-head"><span>第 4 题　答案：<span class="ans">ABC</span></span><span class="lv">预估难度 0.72 · 中档</span></div>
+    <p><span class="tag">解析</span>A 正确：磁电式电流表磁极与铁芯间的磁场是均匀辐向分布的，线圈平面始终与磁感线平行；线圈所受安培力力矩与电流成正比，螺旋弹簧的阻碍力矩与偏转角成正比，故指针偏转角与电流大小成正比，刻度均匀。</p>
+    <p>B 正确：线圈匝数越多，通入相同电流时安培力力矩越大，指针偏转角越大（灵敏度越高）。</p>
+    <p>C 正确：由电流的微观表达式 <i>I</i>＝<i>neSv</i> 及 <i>F</i>＝<i>ILB</i>，得 <i>F</i>＝<i>neSvLB</i>＝<i>neSLvB</i>。</p>
+    <p>D 错误：洛伦兹力对单个运动电荷永不做功，但安培力对通电导线可以做正功或负功（如电动机中安培力使线圈转动）。导线运动时，导线内自由电荷的实际速度是定向移动速度与随导线运动速度的合成，洛伦兹力的两个分力做功的代数和为零，宏观上表现为安培力做功，两者并不矛盾；不能由“洛伦兹力不做功”推出“安培力不做功”。</p>
+    <p><span class="tag warn">易错</span>由“洛伦兹力不做功”推出“安培力不做功”（错选 D）；微观表达式漏掉 <i>L</i> 或 <i>S</i>；误认为指针偏转角与匝数无关。</p>
+  </div>
+
+  <div class="a-item">
+    <div class="a-head"><span>第 5 题　答案：<span class="ans">AB</span></span><span class="lv">预估难度 0.64 · 中档偏难</span></div>
+    <p><span class="tag">解析</span>导体棒受力：重力 <i>mg</i>、斜面支持力 <i>N</i>、安培力 <i>F</i>；电流方向垂直纸面向里。</p>
+    <p>A 正确：磁场竖直向上时，由左手定则得安培力水平向右，<i>F</i>＝<i>ILB</i>；沿斜面方向平衡，<i>F</i>&thinsp;cos<i>θ</i>＝<i>mg</i>&thinsp;sin<i>θ</i>，得 <i>F</i>＝<i>mg</i>&thinsp;tan<i>θ</i>，故 <i>B</i>＝<i>mg</i>&thinsp;tan<i>θ</i>/(<i>IL</i>)。此时 <i>N</i>＝<i>mg</i>&thinsp;cos<i>θ</i>＋<i>F</i>&thinsp;sin<i>θ</i>＝<i>mg</i>/cos<i>θ</i>。</p>
+    <p>B 正确：磁场垂直斜面向上时，安培力沿斜面向上，<i>F</i>＝<i>ILB</i>；平衡条件 <i>ILB</i>＝<i>mg</i>&thinsp;sin<i>θ</i>，得 <i>B</i>＝<i>mg</i>&thinsp;sin<i>θ</i>/(<i>IL</i>)，此时 <i>N</i>＝<i>mg</i>&thinsp;cos<i>θ</i>。</p>
+    <p>C 错误：磁场水平向右时，安培力竖直向下，沿斜面方向没有向上分量，光滑斜面上导体棒不可能保持静止。</p>
+    <p>D 错误：若磁场水平向左且大小合适，安培力竖直向上且大小等于 <i>mg</i>，此时斜面对导体棒的支持力为零，导体棒对斜面的压力也为零，小于 <i>mg</i>&thinsp;cos<i>θ</i>。</p>
+    <p><span class="tag warn">易错</span>斜面正交分解出错（sin、cos 用反）；误认为压力恒等于 <i>mg</i>&thinsp;cos<i>θ</i>（错选 D）；不会通过选择磁场方向构造所需安培力。</p>
+  </div>
+
+  <div class="a-item">
+    <div class="a-head"><span>第 6 题　答案：<span class="ans">BC</span></span><span class="lv">预估难度 0.58 · 较难</span></div>
+    <p><span class="tag">解析</span>电流方向与磁场方向垂直，安培力大小 <i>F</i>＝<i>ILB</i>，与 <i>θ</i> 无关，A 错误。</p>
+    <p>由左手定则，安培力方向斜向左上方，竖直向上分量 <i>F</i><sub><i>y</i></sub>＝<i>ILB</i>&thinsp;cos<i>θ</i>，水平向左分量 <i>F</i><sub><i>x</i></sub>＝<i>ILB</i>&thinsp;sin<i>θ</i>，故安培力与竖直方向成 <i>θ</i> 角，B 正确。</p>
+    <p>对导体棒受力分析，竖直方向：<i>N</i>＝<i>mg</i>－<i>ILB</i>&thinsp;cos<i>θ</i>；由牛顿第三定律，导体棒对导轨的压力大小也为 <i>mg</i>－<i>ILB</i>&thinsp;cos<i>θ</i>，C 正确。</p>
+    <p>导体棒静止时静摩擦力 <i>f</i>＝<i>ILB</i>&thinsp;sin<i>θ</i>，方向水平向右，且满足 <i>ILB</i>&thinsp;sin<i>θ</i> ≤ <i>μ</i>(<i>mg</i>－<i>ILB</i>&thinsp;cos<i>θ</i>)。电流反向后，安培力变为斜向右下方，压力变为 <i>N</i>′＝<i>mg</i>＋<i>ILB</i>&thinsp;cos<i>θ</i>，最大静摩擦力 <i>μ</i>(<i>mg</i>＋<i>ILB</i>&thinsp;cos<i>θ</i>) 比原来更大，而维持平衡所需的静摩擦力大小仍为 <i>ILB</i>&thinsp;sin<i>θ</i>，故导体棒仍保持静止，D 错误。</p>
+    <p><span class="tag warn">易错</span>把安培力写成 <i>ILB</i>&thinsp;sin<i>θ</i>（错选 A）；把“与竖直方向成 <i>θ</i> 角”与“与水平方向成 <i>θ</i> 角”混淆；误判电流反向一定滑动。</p>
+  </div>
+
+  <div class="a-item">
+    <div class="a-head"><span>第 7 题　答案：见下</span><span class="lv">预估难度 0.72 · 中档</span></div>
+    <p><b>（1）</b>竖直向下；大于</p>
+    <p><b>（2）</b>2.00；<i>B</i>＝<i>k</i>/(<i>NL</i>)；0.40</p>
+    <p><b>（3）</b>50（或 <i>N</i>）</p>
+    <p><b>（4）</b>ABD</p>
+    <p><span class="tag">解析</span>（1）磁场垂直纸面向外，电流沿 <i>a</i>→<i>b</i>→<i>c</i>→<i>d</i>→<i>a</i> 时，<i>ab</i> 边电流由 <i>a</i> 流向 <i>b</i>（水平向右），由左手定则得 <i>ab</i> 边所受安培力竖直向下。线圈受到向下的安培力，悬线拉力增大，力传感器示数大于 <i>F</i><sub>0</sub>。</p>
+    <p>（2）电流为 <i>I</i> 时，<i>ab</i> 边所受安培力 <i>F</i><sub>安</sub>＝<i>NBLI</i>，由平衡条件，传感器示数 <i>F</i>＝<i>F</i><sub>0</sub>＋<i>NBLI</i>。故 <i>F</i>-<i>I</i> 图线的斜率 <i>k</i>＝<i>NBL</i>，即 <i>B</i>＝<i>k</i>/(<i>NL</i>)。由图丙，图线过 (0，0.60 N) 与 (0.40 A，1.40 N) 两点，<i>k</i>＝(1.40－0.60)/(0.40－0) N/A＝2.00 N/A；<i>B</i>＝2.00/(50×0.10) T＝0.40 T。</p>
+    <p>（3）漏乘匝数 <i>N</i> 时，按 <i>B</i><sub>测</sub>＝<i>k</i>/<i>L</i> 计算，而真实值 <i>B</i>＝<i>k</i>/(<i>NL</i>)，所以 <i>B</i><sub>测</sub>＝<i>NB</i>＝50<i>B</i>，是真实值的 50 倍。</p>
+    <p>（4）A 将滑片置于接入电阻最大处，可保护电路，正确；B 读数后及时断开开关，可避免线圈长时间通电发热，正确；C 电流过大、通电时间过长会损坏线圈或电源，且线圈发热影响测量，错误；D 为规范的数据处理与作图方法，正确。</p>
+    <p><span class="tag plain">评分参考</span>（1）每空 2 分，共 4 分；（2）每空 2 分，共 6 分；（3）2 分；（4）全部选对得 4 分，共 4 分。</p>
+    <p><span class="tag warn">易错</span>漏乘匝数 <i>N</i>（第 (2)(3) 问连环出错，典型错解 <i>B</i>＝<i>k</i>/<i>L</i>＝20 T）；把 <i>F</i> 轴截距 <i>F</i><sub>0</sub> 当作安培力；有效数字位数不符合要求。</p>
+  </div>
+
+  <div class="a-item">
+    <div class="a-head"><span>第 8 题　答案与解析</span><span class="lv">预估难度 0.66 · 中档偏难</span></div>
+    <p><span class="tag">解析（1）</span>由闭合电路欧姆定律：<i>I</i>＝<i>E</i>/(<i>R</i>＋<i>r</i>)＝12/(1.5＋0.5) A＝6 A。</p>
+    <p>安培力 <i>F</i>＝<i>ILB</i>＝6×0.5×0.5 N＝1.5 N；磁场竖直向上、电流垂直纸面向里，由左手定则得安培力方向水平向右。</p>
+    <p>沿斜面方向：<i>F</i>&thinsp;cos37°＝1.5×0.8 N＝1.2 N，<i>mg</i>&thinsp;sin37°＝0.2×10×0.6 N＝1.2 N，恰好平衡。</p>
+    <p>垂直斜面方向：<i>N</i>＝<i>mg</i>&thinsp;cos37°＋<i>F</i>&thinsp;sin37°＝(0.2×10×0.8＋1.5×0.6) N＝(1.6＋0.9) N＝2.5 N。</p>
+    <p><span class="tag">解析（2）</span>磁场改为垂直斜面向上后，安培力方向沿斜面向上。由平衡条件：<i>F</i>′＝<i>ILB</i>′＝<i>mg</i>&thinsp;sin37°＝1.2 N，得 <i>B</i>′＝1.2/(6×0.5) T＝0.4 T。</p>
+    <p>垂直斜面方向：<i>N</i>′＝<i>mg</i>&thinsp;cos37°＝1.6 N；由牛顿第三定律，导体棒对斜面的压力大小 1.6 N，方向垂直斜面向下。</p>
+    <p><span class="tag">解析（3）</span>电流变为原来的一半：<i>I</i>′＝<i>I</i>/2＝3 A，安培力 <i>F</i>″＝<i>I</i>′<i>LB</i>＝3×0.5×0.5 N＝0.75 N，方向水平向右。</p>
+    <p>沿斜面方向合外力：<i>F</i><sub>合</sub>＝<i>mg</i>&thinsp;sin37°－<i>F</i>″&thinsp;cos37°＝(1.2－0.6) N＝0.6 N，方向沿斜面向下。</p>
+    <p>由牛顿第二定律：<i>a</i>＝<i>F</i><sub>合</sub>/<i>m</i>＝0.6/0.2 m/s²＝3 m/s²，方向沿斜面向下。</p>
+    <p><span class="tag plain">评分参考</span>（1）6 分：电流 2 分，安培力大小及方向 2 分，支持力 2 分；（2）6 分：<i>B</i>′ 3 分，压力大小及方向 3 分；（3）6 分：电流与安培力 2 分，合外力 2 分，加速度大小及方向 2 分。其他正确解法同样给分；缺少方向说明的每处扣 1 分。</p>
+    <p><span class="tag warn">易错</span>电流计算漏掉电源内阻；安培力方向判断错误；求支持力时漏掉安培力垂直斜面的分量；第 (3) 问沿用“平衡”列式，或把电流减半理解为安培力也直接减半（仅当 <i>B</i>、<i>L</i> 不变时成立，需写清依据）。</p>
+  </div>
+
+  <h2>三、命题说明</h2>
+
+  <h3>（一）命题范围与取向</h3>
+  <p>本卷限定人教版选择性必修第二册第一章第 1 节《磁场对通电导线的作用力》与第 2 节《磁场对运动电荷的作用力》。命题以“高频考点＋典型错误”为线索：每题对应一个相对独立的考点组合，四个选项分别暴露不同的典型错误，尽量减少同一情境的无意义重复。全卷按难度系数 0.70 左右控制：第 1、7 题保底得分，第 2、3、4 题稳中求准，第 5、8 题中档拉分，第 6 题培优拔高。</p>
+
+  <h3>（二）双向细目表</h3>
+  <table class="spec">
+    <colgroup><col style="width:5%;"><col style="width:7%;"><col style="width:6%;"><col style="width:28%;"><col style="width:46%;"><col style="width:8%;"></colgroup>
+    <thead><tr><th>题号</th><th>题型</th><th>分值</th><th>核心考点</th><th>暴露的典型错误 / 诊断价值</th><th>预估难度</th></tr></thead>
+    <tbody>
+    <tr><td class="c">1</td><td class="c">多选</td><td class="c">6</td><td>洛伦兹力方向（左手定则、负电荷）；洛伦兹力大小（<i>F</i>＝<i>qvB</i>&thinsp;sin<i>θ</i>、<i>v</i>∥<i>B</i> 时为零）；洛伦兹力不做功</td><td>负电荷用左手定则漏“四指反向”；把 <i>F</i>＝<i>qvB</i> 当普适公式；误认为沿磁感线运动仍受力</td><td class="c">0.82</td></tr>
+    <tr><td class="c">2</td><td class="c">多选</td><td class="c">6</td><td>直导线周围磁场分布；安培力方向；同向电流相吸、反向电流相斥；非匀强磁场中闭合线框的合力与形变趋势</td><td>误套“闭合线框在匀强磁场中合力为零”；忽视“近强远弱”；电流反向后的合力方向判断错</td><td class="c">0.72</td></tr>
+    <tr><td class="c">3</td><td class="c">多选</td><td class="c">6</td><td>安培力大小 <i>F</i>＝<i>ILB</i> 与方向；弯曲导线的有效长度与等效法</td><td>两段受力大小直接相加；误认为合力沿 <i>ac</i> 连线；有效长度取错</td><td class="c">0.70</td></tr>
+    <tr><td class="c">4</td><td class="c">多选</td><td class="c">6</td><td>磁电式电流表原理（辐向磁场、偏角与电流成正比、匝数）；安培力与洛伦兹力的宏观微观关系（<i>I</i>＝<i>neSv</i>）；安培力做功与洛伦兹力不做功</td><td>由“洛伦兹力不做功”推出“安培力不做功”；微观表达式漏 <i>L</i> 或 <i>S</i>；匝数对偏角的影响判断错</td><td class="c">0.72</td></tr>
+    <tr><td class="c">5</td><td class="c">多选</td><td class="c">6</td><td>安培力作用下的斜面平衡；磁场方向变化时安培力方向与大小；压力与极值分析</td><td>斜面受力分解出错；误认为压力恒为 <i>mg</i>&thinsp;cos<i>θ</i>；不会构造所需安培力</td><td class="c">0.64</td></tr>
+    <tr><td class="c">6</td><td class="c">多选</td><td class="c">6</td><td>斜向磁场中的安培力（<i>F</i>＝<i>ILB</i>，方向垂直于 <i>B</i> 与 <i>I</i>）；正交分解；静摩擦与最大静摩擦；电流反向的动态判断</td><td>把 <i>F</i> 写成 <i>ILB</i>&thinsp;sin<i>θ</i>；方向角与竖直、水平混淆；误判电流反向一定滑动</td><td class="c">0.58</td></tr>
+    <tr><td class="c">7</td><td class="c">实验</td><td class="c">16</td><td>安培力法测磁感应强度：安培力方向与传感器读数、<i>F</i>-<i>I</i> 图像斜率、<i>B</i>＝<i>k</i>/(<i>NL</i>)、匝数、有效数字、实验注意事项</td><td>漏乘匝数 <i>N</i>；把截距 <i>F</i><sub>0</sub> 当安培力；斜率与 <i>B</i> 的关系式推导错；有效数字不规范</td><td class="c">0.72</td></tr>
+    <tr><td class="c">8</td><td class="c">计算</td><td class="c">18</td><td>闭合电路欧姆定律；安培力大小与方向；斜面平衡的正交分解；磁场方向改变后的平衡；牛顿第二定律求瞬时加速度</td><td>漏电源内阻；安培力方向错；支持力漏安培力分量；电流减半后按平衡列式</td><td class="c">0.66</td></tr>
+    </tbody>
+  </table>
+
+  <h3>（三）考点覆盖情况</h3>
+  <ul class="plain">
+    <li><b>洛伦兹力的方向、大小与不做功：</b>第 1 题（左手定则与负电荷、<i>F</i>＝<i>qvB</i>&thinsp;sin<i>θ</i>、<i>v</i>∥<i>B</i> 不受力、洛伦兹力不做功）；第 4 题 D 项（与安培力做功的辨析）。</li>
+    <li><b>安培力的方向（左手定则）：</b>第 2、3、5、6、7、8 题，分别覆盖“线框与直导线”“折线导线”“斜面”“水平导轨”“实验读数”“计算题”六种情境，方向判断不重复设障。</li>
+    <li><b>安培力的大小（<i>F</i>＝<i>ILB</i>，<i>F</i>＝<i>ILB</i>&thinsp;sin<i>θ</i>）：</b>第 3、5、6、7、8 题；第 6 题 A 项专门辨析“斜向磁场中安培力仍为 <i>ILB</i>”。</li>
+    <li><b>弯曲导线的有效长度与等效法：</b>第 3 题（直角折线的等效长度为 √2<i>L</i>）；第 2 题 A 项辨析“闭合线框在非匀强磁场中合力不为零”，第 3 题解析补充“闭合线框在匀强磁场中合力为零”。</li>
+    <li><b>同向电流相吸、反向电流相斥与导体运动趋势：</b>第 2 题（线框与直导线：靠近趋势、扩张趋势、电流反向后的趋势）。</li>
+    <li><b>磁电式电流表原理：</b>第 4 题 A、B 项（均匀辐向磁场、偏角与电流成正比、匝数影响）。</li>
+    <li><b>安培力与洛伦兹力的宏观、微观关系：</b>第 4 题 C 项（<i>I</i>＝<i>neSv</i> 与 <i>F</i>＝<i>neSLvB</i>）、D 项（宏观做功辨析）；第 7 题（<i>N</i> 匝线圈的安培力 <i>F</i>＝<i>NBLI</i>）。</li>
+    <li><b>安培力作用下的平衡与动力学：</b>第 5 题（斜面平衡、磁场方向可变、压力分析）；第 6 题（水平导轨、斜向磁场、静摩擦）；第 8 题（闭合电路＋斜面平衡＋磁场方向改变＋瞬时加速度）。</li>
+    <li><b>实验探究与数据处理：</b>第 7 题（安培力法测磁感应强度、<i>F</i>-<i>I</i> 图像法、误差来源、有效数字、操作规范）。</li>
+  </ul>
+
+  <h3>（四）整体难度分布</h3>
+  <table class="diff">
+    <thead><tr><th>难度档次</th><th>题号</th><th>分值</th><th>分值占比</th><th>预估难度系数</th></tr></thead>
+    <tbody>
+    <tr><td>容易（≥0.80）</td><td>1</td><td>6</td><td>8.6%</td><td>0.82</td></tr>
+    <tr><td>中档（0.60～0.79）</td><td>2、3、4、5、7、8</td><td>58</td><td>82.9%</td><td>0.64～0.72</td></tr>
+    <tr><td>较难（＜0.60）</td><td>6</td><td>6</td><td>8.6%</td><td>0.58</td></tr>
+    <tr><td>合计</td><td>8 题</td><td>70</td><td>100%</td><td>加权 0.69</td></tr>
+    </tbody>
+  </table>
+  <p>全卷加权预估难度＝(6×0.82＋6×0.72＋6×0.70＋6×0.72＋6×0.64＋6×0.58＋16×0.72＋18×0.66)÷70≈48.48÷70≈0.69，与 0.70 的目标一致。其中多选题已按“全对 6 分、选对但不全 3 分”的规则估算得分率。</p>
+  <p>说明：难度系数为命题预估。若在物理基础较好的培优班使用，实测难度系数可能升到 0.72～0.75；在基础较弱的班级使用可能降到 0.62～0.65。建议根据学情微调：基础班可把第 6 题换成概念辨析类多选，培优班可将第 6、8 题第 (3) 问作为重点讲评。</p>
+
+  <h3>（五）讲评建议</h3>
+  <ul class="plain">
+    <li>限时 45 分钟完成后，先统计各选项误选率。第 2 题 A 项、第 3 题 C 项、第 4 题 D 项、第 6 题 A 项的误选最能反映学生的概念漏洞，建议要求学生写出误选项的错因。</li>
+    <li>第 7 题建议配合实物装置或演示实验讲评，重点讨论“拉力变化与安培力的关系”“斜率 <i>k</i>＝<i>NBL</i>”“漏乘匝数 <i>N</i>”三个失分点。</li>
+    <li>第 8 题可与第 5 题 D 项联动讲评：第 8 题第 (1) 问中支持力 2.5 N 大于 <i>mg</i>&thinsp;cos<i>θ</i>，第 (2) 问中等于 <i>mg</i>&thinsp;cos<i>θ</i>，由此引出“支持力不一定等于 <i>mg</i>&thinsp;cos<i>θ</i>”的讨论。变式：若第 (2) 问中磁场方向可在截面内任意选取，求所需磁感应强度的最小值，并说明理由（最小值为 <i>mg</i>&thinsp;sin<i>θ</i>/(<i>IL</i>)＝0.4 T，方向垂直斜面向上）。</li>
+  </ul>
+
+  <div class="foot">教师版结束 · 答案与命题说明 · 共 8 题 70 分</div>
+</main>
+</body>
+</html>
